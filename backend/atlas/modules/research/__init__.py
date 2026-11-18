@@ -1,0 +1,17 @@
+"""research domain module."""
+
+from atlas.modules.research.domain import (
+    ARTIFACT_STATUS_FAILED,
+    ARTIFACT_STATUS_PENDING,
+    ARTIFACT_STATUS_READY,
+    ARTIFACT_STATUS_REJECTED,
+    ARTIFACT_STATUSES,
+)
+
+__all__ = [
+    "ARTIFACT_STATUS_FAILED",
+    "ARTIFACT_STATUS_PENDING",
+    "ARTIFACT_STATUS_READY",
+    "ARTIFACT_STATUS_REJECTED",
+    "ARTIFACT_STATUSES",
+]

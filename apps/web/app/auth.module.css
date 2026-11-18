@@ -1,0 +1,147 @@
+.shell {
+  --ink: #1a2332;
+  --muted: #4a5568;
+  --line: #c5cdd8;
+  --paper: #f7f5f0;
+  --band: #e8eef5;
+  --accent: #1f4e79;
+  --danger: #8b2e2e;
+
+  min-height: 100vh;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  color: var(--ink);
+  background:
+    radial-gradient(ellipse 80% 50% at 100% 0%, var(--band), transparent 55%),
+    linear-gradient(180deg, #fbfaf7 0%, var(--paper) 100%);
+}
+
+.header {
+  padding: 1.75rem 1.5rem 0;
+  max-width: 40rem;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.brand {
+  margin: 0;
+  font-family: var(--font-display), "Source Serif 4", Georgia, serif;
+  font-size: clamp(2.5rem, 6vw, 3.5rem);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+  color: var(--accent);
+}
+
+.main {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 1rem;
+  padding: 2rem 1.5rem 3rem;
+  max-width: 40rem;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.headline {
+  margin: 0;
+  font-family: var(--font-display), "Source Serif 4", Georgia, serif;
+  font-size: clamp(1.35rem, 3.5vw, 1.75rem);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+}
+
+.support {
+  margin: 0;
+  font-family: var(--font-sans), "Source Sans 3", sans-serif;
+  font-size: 1.05rem;
+  line-height: 1.55;
+  color: var(--muted);
+  max-width: 34rem;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+  max-width: 22rem;
+}
+
+.label {
+  font-family: var(--font-sans), "Source Sans 3", sans-serif;
+  font-size: 0.9rem;
+  color: var(--muted);
+  margin-top: 0.5rem;
+}
+
+.input {
+  font-family: var(--font-sans), "Source Sans 3", sans-serif;
+  font-size: 1rem;
+  padding: 0.65rem 0.75rem;
+  border: 1px solid var(--line);
+  background: #fff;
+  color: var(--ink);
+  border-radius: 2px;
+}
+
+.input:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+.submit {
+  margin-top: 1rem;
+  align-self: flex-start;
+  font-family: var(--font-sans), "Source Sans 3", sans-serif;
+  font-size: 1rem;
+  padding: 0.65rem 1.25rem;
+  border: 1px solid var(--accent);
+  background: var(--accent);
+  color: #fff;
+  cursor: pointer;
+  border-radius: 2px;
+}
+
+.submit:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.error {
+  margin: 0.5rem 0 0;
+  font-family: var(--font-sans), "Source Sans 3", sans-serif;
+  font-size: 0.9rem;
+  color: var(--danger);
+}
+
+.switch {
+  margin: 1rem 0 0;
+  font-family: var(--font-sans), "Source Sans 3", sans-serif;
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+
+.switch a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.footer {
+  border-top: 1px solid var(--line);
+  padding: 1.25rem 1.5rem 1.75rem;
+  max-width: 40rem;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.framing {
+  margin: 0;
+  font-family: var(--font-sans), "Source Sans 3", sans-serif;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: var(--muted);
+}

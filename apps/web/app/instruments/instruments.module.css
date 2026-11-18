@@ -1,0 +1,460 @@
+.shell {
+  --ink: #1a2332;
+  --muted: #4a5568;
+  --line: #c5cdd8;
+  --paper: #f7f5f0;
+  --band: #e8eef5;
+  --accent: #1f4e79;
+  --danger: #8b2e2e;
+
+  min-height: 100vh;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  color: var(--ink);
+  background:
+    radial-gradient(ellipse 80% 50% at 100% 0%, var(--band), transparent 55%),
+    linear-gradient(180deg, #fbfaf7 0%, var(--paper) 100%);
+}
+
+.header {
+  padding: 1.75rem 1.5rem 0;
+  max-width: 42rem;
+  margin: 0 auto;
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.75rem 1.5rem;
+}
+
+.brand {
+  margin: 0;
+  font-family: var(--font-display), "Source Serif 4", Georgia, serif;
+  font-size: clamp(2rem, 5vw, 2.75rem);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1rem;
+  font-family: var(--font-sans), "Source Sans 3", sans-serif;
+  font-size: 0.95rem;
+}
+
+.nav a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.main {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  padding: 2rem 1.5rem 3rem;
+  max-width: 42rem;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.headline {
+  margin: 0;
+  font-family: var(--font-display), "Source Serif 4", Georgia, serif;
+  font-size: clamp(1.35rem, 3.5vw, 1.75rem);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+}
+
+.support {
+  margin: 0;
+  font-family: var(--font-sans), "Source Sans 3", sans-serif;
+  font-size: 1.05rem;
+  line-height: 1.55;
+  color: var(--muted);
+}
+
+.searchRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: stretch;
+}
+
+.input {
+  flex: 1 1 12rem;
+  font-family: var(--font-sans), "Source Sans 3", sans-serif;
+  font-size: 1rem;
+  padding: 0.65rem 0.75rem;
+  border: 1px solid var(--line);
+  background: #fff;
+  color: var(--ink);
+  border-radius: 2px;
+}
+
+.input:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+.button {
+  font-family: var(--font-sans), "Source Sans 3", sans-serif;
+  font-size: 1rem;
+  padding: 0.65rem 1.25rem;
+  border: 1px solid var(--accent);
+  background: var(--accent);
+  color: #fff;
+  cursor: pointer;
+  border-radius: 2px;
+}
+
+.button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.error {
+  margin: 0;
+  font-family: var(--font-sans), "Source Sans 3", sans-serif;
+  font-size: 0.9rem;
+  color: var(--danger);
+}
+
+.note {
+  margin: 0;
+  font-family: var(--font-sans), "Source Sans 3", sans-serif;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.results {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.resultLink {
+  display: grid;
+  gap: 0.15rem;
+  text-decoration: none;
+  color: inherit;
+  padding: 0.35rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.resultLink:hover .symbol {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.symbol {
+  font-family: var(--font-sans), "Source Sans 3", sans-serif;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.meta {
+  font-family: var(--font-sans), "Source Sans 3", sans-serif;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.type {
+  font-family: var(--font-sans), "Source Sans 3", sans-serif;
+  font-size: 0.8rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+
+.detailGrid {
+  display: grid;
+  gap: 0.75rem 1.5rem;
+  font-family: var(--font-sans), "Source Sans 3", sans-serif;
+}
+
+.detailRow {
+  display: grid;
+  grid-template-columns: 8rem 1fr;
+  gap: 0.5rem;
+  align-items: baseline;
+}
+
+.detailLabel {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.detailValue {
+  font-size: 1rem;
+  color: var(--ink);
+}
+
+.missing {
+  color: var(--danger);
+}
+
+.history {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-family: var(--font-sans), "Source Sans 3", sans-serif;
+  font-size: 0.9rem;
+  color: var(--muted);
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.researchSection {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-top: 0.5rem;
+}
+
+.researchIntro {
+  margin: 0;
+  font-family: var(--font-sans), "Source Sans 3", sans-serif;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+.lenses {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.lens {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--line);
+}
+
+.lensTitle {
+  margin: 0;
+  font-family: var(--font-display), "Source Serif 4", Georgia, serif;
+  font-size: 1.15rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+.lensMeta {
+  margin: 0;
+  font-family: var(--font-sans), "Source Sans 3", sans-serif;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.lensBody {
+  margin: 0;
+  font-family: var(--font-sans), "Source Sans 3", sans-serif;
+  font-size: 0.95rem;
+  line-height: 1.55;
+  white-space: pre-wrap;
+}
+
+.lensActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 0.75rem;
+}
+
+.buttonSecondary {
+  font-family: var(--font-sans), "Source Sans 3", sans-serif;
+  font-size: 0.9rem;
+  padding: 0.5rem 0.9rem;
+  border: 1px solid var(--accent);
+  background: transparent;
+  color: var(--accent);
+  cursor: pointer;
+  border-radius: 2px;
+}
+
+.buttonSecondary:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.provenance {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-top: 0.35rem;
+  padding: 0.75rem 0;
+  border-top: 1px dashed var(--line);
+}
+
+.provenanceTitle {
+  margin: 0;
+  font-family: var(--font-sans), "Source Sans 3", sans-serif;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.provenanceList {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  font-family: var(--font-sans), "Source Sans 3", sans-serif;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.provenanceItem {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.notesSection {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-top: 0.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+}
+
+.notesIntro {
+  margin: 0;
+  font-family: var(--font-sans), "Source Sans 3", sans-serif;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+.notesList {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.noteItem {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--line);
+}
+
+.noteBody {
+  margin: 0;
+  font-family: var(--font-sans), "Source Sans 3", sans-serif;
+  font-size: 0.95rem;
+  line-height: 1.55;
+  white-space: pre-wrap;
+  color: var(--ink);
+}
+
+.noteMeta {
+  margin: 0;
+  font-family: var(--font-sans), "Source Sans 3", sans-serif;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.noteActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 0.75rem;
+}
+
+.noteComposer {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.textarea {
+  font-family: var(--font-sans), "Source Sans 3", sans-serif;
+  font-size: 1rem;
+  line-height: 1.5;
+  padding: 0.65rem 0.75rem;
+  border: 1px solid var(--line);
+  background: #fff;
+  color: var(--ink);
+  border-radius: 2px;
+  min-height: 6rem;
+  resize: vertical;
+}
+
+.textarea:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+.footer {
+  border-top: 1px solid var(--line);
+  padding: 1.25rem 1.5rem 1.75rem;
+  max-width: 42rem;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.framing {
+  margin: 0;
+  font-family: var(--font-sans), "Source Sans 3", sans-serif;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+.sectionNav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem 1rem;
+  font-family: var(--font-sans), "Source Sans 3", sans-serif;
+  font-size: 0.9rem;
+}
+.sectionNav a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.subhead {
+  margin: 0.5rem 0 0;
+  font-family: var(--font-display), "Source Serif 4", Georgia, serif;
+  font-size: clamp(1.15rem, 3vw, 1.4rem);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+}
+
+/* Small screens: the fixed 8rem label column overflows narrow viewports and
+   long note/research text must be allowed to wrap. Layout only — no redesign. */
+@media (max-width: 30rem) {
+  .detailRow {
+    grid-template-columns: 1fr;
+  }
+
+  .searchRow {
+    flex-direction: column;
+  }
+
+  .lensBody,
+  .noteBody,
+  .provenanceItem {
+    overflow-wrap: anywhere;
+  }
+}

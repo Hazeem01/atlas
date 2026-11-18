@@ -1,0 +1,87 @@
+.figure {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.caption {
+  font-family: var(--font-sans), "Source Sans 3", sans-serif;
+  font-size: 0.9rem;
+  line-height: 1.45;
+  color: #4a5568;
+}
+
+.svg {
+  width: 100%;
+  height: auto;
+  max-height: 12rem;
+  background: #fff;
+  border: 1px solid #c5cdd8;
+  border-radius: 2px;
+}
+
+.line {
+  stroke: #1f4e79;
+  stroke-width: 2;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+
+.meta {
+  margin: 0;
+  font-family: var(--font-sans), "Source Sans 3", sans-serif;
+  font-size: 0.85rem;
+  color: #4a5568;
+}
+
+.empty {
+  margin: 0;
+  font-family: var(--font-sans), "Source Sans 3", sans-serif;
+  font-size: 0.95rem;
+  color: #4a5568;
+}
+
+.details {
+  font-family: var(--font-sans), "Source Sans 3", sans-serif;
+  font-size: 0.85rem;
+  color: #4a5568;
+}
+
+.details summary {
+  cursor: pointer;
+  color: #1f4e79;
+}
+
+.details summary:focus-visible {
+  outline: 2px solid #1f4e79;
+  outline-offset: 3px;
+}
+
+.tableWrap {
+  max-height: 16rem;
+  overflow: auto;
+  margin-top: 0.5rem;
+  border: 1px solid #c5cdd8;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+}
+
+.table th,
+.table td {
+  padding: 0.3rem 0.6rem;
+  text-align: left;
+  border-bottom: 1px solid #e2e8f0;
+  white-space: nowrap;
+}
+
+.table th {
+  position: sticky;
+  top: 0;
+  background: #f7f5f0;
+  font-weight: 600;
+}

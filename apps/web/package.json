@@ -1,0 +1,28 @@
+{
+  "name": "web",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --turbopack",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "test:unit": "tsx --test lib/instruments/display.test.ts lib/instruments/chart.test.ts lib/watchlist/helpers.test.ts lib/portfolio/helpers.test.ts lib/research/display.test.ts lib/notes/helpers.test.ts lib/errors/display.test.ts lib/framing.test.ts lib/journeys/display.test.ts lib/security.test.ts lib/a11y.test.ts"
+  },
+  "dependencies": {
+    "next": "^15.5.24",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "^15.5.24",
+    "tsx": "^4.19.0",
+    "typescript": "^5"
+  }
+}

@@ -1,0 +1,54 @@
+:root {
+  --background: #f7f5f0;
+  --foreground: #1a2332;
+  --ink: #1a2332;
+  --muted: #4a5568;
+  --line: #c5cdd8;
+  --paper: #f7f5f0;
+  --band: #e8eef5;
+  --accent: #1f4e79;
+  --danger: #8b2e2e;
+  --focus: #1f4e79;
+}
+
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: var(--font-sans), "Source Sans 3", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
